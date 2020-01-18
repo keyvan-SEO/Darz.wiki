@@ -1,1 +1,2 @@
+# Darz Art platform
 Darz is a professional [art platform](https://darz.art/) recently established with the vision of being number one multinational art platform including [artworks for sale](https://darz.art/en/artworks), introducing art galleries to art lovers and letting them know about happening and upcoming art fairs and auctions.
